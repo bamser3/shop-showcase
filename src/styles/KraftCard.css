@@ -1,0 +1,22 @@
+.kraft-card {
+  background-color: #242424;
+  padding: 15px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: background 0.2s;
+}
+
+.kraft-card:hover {
+  background-color: #484747;
+}
+
+.kraft-card h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.kraft-card p {
+  font-size: 0.9rem;
+}

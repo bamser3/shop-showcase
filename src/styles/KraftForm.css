@@ -1,0 +1,34 @@
+.kraft-form-container {
+  padding: 20px;
+  max-width: 500px;
+  margin: 20px auto;
+  background-color: #1a1a1a;
+  border-radius: 8px;
+}
+
+.kraft-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.kraft-form input,
+.kraft-form textarea,
+.kraft-form button {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #646cff;
+  background-color: #242424;
+  color: white;
+}
+
+.kraft-form button {
+  background-color: #646cff;
+  border: none;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.kraft-form button:hover {
+  background-color: #4b4aff;
+}

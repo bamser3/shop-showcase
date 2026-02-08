@@ -1,0 +1,51 @@
+body {
+  text-align: center;
+}
+
+.title {
+  font-size: 16em;
+}
+
+.main-page-text {
+  display: grid;
+  place-content: center;
+  height: 80vh;
+}
+
+.title-letters {
+  display: flex;
+  gap: 0.1em;
+  font-family: "MigleDisplay", sans-serif;
+}
+
+.title-letters p {
+  margin: 0;
+}
+
+.kl {
+  color: red;
+  transform: rotate(-8deg);
+}
+.rl {
+  color: red;
+  transform: rotate(6deg);
+}
+.al {
+  color: red;
+  transform: rotate(-4deg);
+}
+.fl {
+  color: red;
+  transform: rotate(9deg);
+}
+.tl {
+  color: red;
+  transform: rotate(-6deg);
+}
+
+@font-face {
+  font-family: "MigleDisplay";
+  src: url("src/fonts/MigleDisplay.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}

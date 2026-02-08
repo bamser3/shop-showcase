@@ -1,0 +1,74 @@
+{
+  "krafts": [
+    {
+      "id": "1",
+      "name": "Handmade Wooden Bowl",
+      "description": "A beautifully carved wooden bowl.",
+      "price": 250,
+      "location": "Nairobi"
+    },
+    {
+      "id": "2",
+      "name": "Leather Wallet",
+      "description": "Premium leather wallet for everyday use.",
+      "price": 400,
+      "location": "Mombasa"
+    },
+    {
+      "id": "3",
+      "name": "Woven Basket",
+      "description": "Colorful hand-woven basket.",
+      "price": 180,
+      "location": "Kisumu"
+    },
+    {
+      "id": "4",
+      "name": "Clay Mug",
+      "description": "Hand-thrown ceramic mug.",
+      "price": 150,
+      "location": "Nairobi"
+    },
+    {
+      "id": "5",
+      "name": "Beaded Necklace",
+      "description": "Traditional beaded necklace.",
+      "price": 50,
+      "location": "Mombasa"
+    },
+    {
+      "id": "6",
+      "name": "Handmade Journal",
+      "description": "Leather-bound journal.",
+      "price": 220,
+      "location": "Kisumu"
+    },
+    {
+      "id": "7",
+      "name": "Decorative Plate",
+      "description": "Painted wooden plate.",
+      "price": 270,
+      "location": "Nairobi"
+    },
+    {
+      "id": "8",
+      "name": "Handwoven Scarf",
+      "description": "Soft wool scarf.",
+      "price": 350,
+      "location": "Mombasa"
+    },
+    {
+      "id": "9",
+      "name": "Wooden Spoon Set",
+      "description": "Set of 3 carved spoons.",
+      "price": 330,
+      "location": "Kisumu"
+    },
+    {
+      "id": "10",
+      "name": "Miniature Pottery Vase",
+      "description": "Decorative small vase.",
+      "price": 200,
+      "location": "Nairobi"
+    }
+  ]
+}
